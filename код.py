@@ -1,0 +1,1 @@
+'''"C:\Users\Asus\Desktop\4-7-дз\venv\Scripts\Activate.ps1"'''
